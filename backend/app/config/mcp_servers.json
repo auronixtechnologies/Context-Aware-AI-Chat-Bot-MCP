@@ -1,0 +1,41 @@
+{
+  "servers": [
+    {
+      "name": "academic_database",
+      "type": "database",
+      "enabled": true,
+      "config": {
+        "database_type": "postgresql",
+        "connection_string": "${DATABASE_URL}"
+      }
+    },
+    {
+      "name": "gemini_llm",
+      "type": "llm",
+      "enabled": true,
+      "config": {
+        "provider": "google",
+        "model": "gemini-pro",
+        "api_key": "${GEMINI_API_KEY}"
+      }
+    },
+    {
+      "name": "document_processor",
+      "type": "tool",
+      "enabled": true,
+      "config": {
+        "max_document_size_mb": 50,
+        "supported_formats": ["pdf", "docx", "txt", "md"]
+      }
+    },
+    {
+      "name": "academic_analytics",
+      "type": "analytics",
+      "enabled": true,
+      "config": {
+        "tracking_enabled": true,
+        "events_to_track": ["user_query", "assistant_response", "document_upload"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Root .gitignore
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+## Environment
+.env
+.env.local
+.env.*.local
+
+## Backend
+backend/venv/
+backend/__pycache__/
+backend/test.db
+backend/*.pyc
+backend/.pytest_cache/
+backend/dist/
+
+## Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Logs
+*.log
+logs/
+
+## Database
+*.db
+*.sqlite
+*.sqlite3
+postgres_data/
+
+## Cache
+.cache/
+.pytest_cache/
+.tox/
